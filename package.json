@@ -1,0 +1,19 @@
+{
+  "name": "nexusgraph",
+  "version": "1.0.0",
+  "description": "Transform any text into an interactive AI-powered knowledge graph using Gemma 4",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["gemma4", "knowledge-graph", "ai", "d3js", "devchallenge"],
+  "author": "Saquib",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
+  }
+}
